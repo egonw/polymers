@@ -2889,6 +2889,17 @@
           "es": "https://es.wikipedia.org/wiki/Polietileno_expandido",
           "ru": "https://ru.wikipedia.org/wiki/%D0%92%D1%81%D0%BF%D0%B5%D0%BD%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BF%D0%BE%D0%BB%D0%B8%D1%8D%D1%82%D0%B8%D0%BB%D0%B5%D0%BD"
         }
+      },
+      {
+        "qid": "Q6807106",
+        "label": "Medium-density polyethylene",
+        "cxsmiles": [],
+        "photos": [],
+        "wikipedia": {
+          "en": "https://en.wikipedia.org/wiki/Medium-density_polyethylene",
+          "fr": "https://fr.wikipedia.org/wiki/Poly%C3%A9thyl%C3%A8ne_moyenne_densit%C3%A9",
+          "es": "https://es.wikipedia.org/wiki/Polietileno_de_densidad_media"
+        }
       }
     ]
   },
@@ -3167,6 +3178,15 @@
         "wikipedia": {
           "de": "https://de.wikipedia.org/wiki/Cellulosetrinitrat",
           "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D1%80%D0%BE%D0%BA%D1%81%D0%B8%D0%BB%D0%B8%D0%BD"
+        }
+      },
+      {
+        "qid": "Q17005197",
+        "label": "Ball propellant",
+        "cxsmiles": [],
+        "photos": [],
+        "wikipedia": {
+          "en": "https://en.wikipedia.org/wiki/Ball_propellant"
         }
       },
       {
@@ -4527,19 +4547,11 @@
         "cxsmiles": [],
         "photos": [],
         "wikipedia": {
+          "en": "https://en.wikipedia.org/wiki/Mylar",
           "de": "https://de.wikipedia.org/wiki/Biaxial_orientierte_Polyester-Folie",
+          "fr": "https://fr.wikipedia.org/wiki/Mylar",
           "fa": "https://fa.wikipedia.org/wiki/%D8%A8%D9%88%D9%BE%D8%AA",
           "ru": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%B9%D0%BB%D0%B0%D1%80"
-        }
-      },
-      {
-        "qid": "Q10334136",
-        "label": "Mylar",
-        "cxsmiles": [],
-        "photos": [],
-        "wikipedia": {
-          "en": "https://en.wikipedia.org/wiki/Mylar",
-          "fr": "https://fr.wikipedia.org/wiki/Mylar"
         }
       }
     ]
@@ -5001,6 +5013,138 @@
         }
       }
     ]
+  },
+  {
+    "qid": "Q146139",
+    "label": "polyoxymethylene",
+    "description": "engineering thermoplastic polymer",
+    "cxsmiles": [
+      "[*]CO[*] |Sg:n:1,2::ht|"
+    ],
+    "photos": [
+      {
+        "file": "Keck clips.jpg",
+        "artist": "Edgar181",
+        "license": "Public domain"
+      }
+    ],
+    "classes": [
+      {
+        "qid": "Q119896085",
+        "label": "type of polymer"
+      }
+    ],
+    "monomers": [
+      {
+        "qid": "Q161210",
+        "label": "formaldehyde"
+      }
+    ],
+    "identifiers": {
+      "cas": [
+        "9002-81-7"
+      ],
+      "chebi": [
+        "61536"
+      ],
+      "pubchem_cid": [],
+      "pubchem_sid": [],
+      "ec": [],
+      "echa": [],
+      "dsstox": [
+        "DTXSID001010896"
+      ],
+      "mesh": [],
+      "openalex": [
+        "C2776904851"
+      ]
+    },
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/Polyoxymethylene",
+      "nl": "https://nl.wikipedia.org/wiki/Polyoxymethyleen",
+      "de": "https://de.wikipedia.org/wiki/Polyoxymethylene",
+      "fr": "https://fr.wikipedia.org/wiki/Polyoxym%C3%A9thyl%C3%A8ne",
+      "it": "https://it.wikipedia.org/wiki/Poliossimetilene",
+      "es": "https://es.wikipedia.org/wiki/Poliacetal",
+      "fa": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84%DB%8C%E2%80%8C%D8%A7%DA%A9%D8%B3%DB%8C%E2%80%8C%D9%85%D8%AA%DB%8C%D9%84%D9%86",
+      "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D0%B8%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D0%BB%D1%8C%D0%B4%D0%B5%D0%B3%D0%B8%D0%B4",
+      "ja": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%AA%E3%82%A2%E3%82%BB%E3%82%BF%E3%83%BC%E3%83%AB",
+      "zh": "https://zh.wikipedia.org/wiki/%E8%81%9A%E7%94%B2%E9%86%9B"
+    },
+    "properties": [
+      {
+        "property": "P5681",
+        "label": "flexural modulus",
+        "value": "2.6",
+        "lower": null,
+        "upper": null,
+        "unit": {
+          "qid": "Q53448922",
+          "label": "gigapascal"
+        },
+        "qualifiers": [],
+        "references": []
+      },
+      {
+        "property": "P5677",
+        "label": "flexural strength",
+        "value": "91.0",
+        "lower": null,
+        "upper": null,
+        "unit": {
+          "qid": "Q21062777",
+          "label": "megapascal"
+        },
+        "qualifiers": [],
+        "references": [
+          {
+            "source": null,
+            "label": null,
+            "doi": null,
+            "url": "https://www.ridderflex.nl/wp-content/uploads/POM-Delrin%C2%AE-naturel.pdf"
+          }
+        ]
+      },
+      {
+        "property": "P5675",
+        "label": "relative permittivity",
+        "value": "3.8",
+        "lower": null,
+        "upper": null,
+        "unit": null,
+        "qualifiers": [
+          {
+            "property": "P2144",
+            "label": "frequency",
+            "value": "1000.0",
+            "valueLabel": null,
+            "unit": {
+              "qid": "Q39369",
+              "label": "hertz"
+            }
+          },
+          {
+            "property": "P2076",
+            "label": "temperature",
+            "value": "25.0",
+            "valueLabel": null,
+            "unit": {
+              "qid": "Q25267",
+              "label": "degree Celsius"
+            }
+          }
+        ],
+        "references": [
+          {
+            "source": "Q20887890",
+            "label": "CRC Handbook of Chemistry and Physics (95th edition)",
+            "doi": null,
+            "url": null
+          }
+        ]
+      }
+    ],
+    "members": []
   },
   {
     "qid": "Q146174",
@@ -6370,7 +6514,7 @@
   {
     "qid": "Q146368",
     "label": "polyvinyl chloride",
-    "description": "synthetic plastic polymer - A thermoplastic resin produced by the polymerization of vinyl chloride gas.",
+    "description": "synthetic plastic polymer",
     "cxsmiles": [
       "[*]CC([Cl])[*] |Sg:n:1,2,3::ht|"
     ],
@@ -7536,6 +7680,15 @@
         "wikipedia": {}
       },
       {
+        "qid": "Q25042224",
+        "label": "Nylon TMDT",
+        "cxsmiles": [],
+        "photos": [],
+        "wikipedia": {
+          "en": "https://en.wikipedia.org/wiki/Nylon_TMDT"
+        }
+      },
+      {
         "qid": "Q28456585",
         "label": "Nylon 1,6",
         "cxsmiles": [
@@ -7645,10 +7798,6 @@
       {
         "qid": "Q119896085",
         "label": "type of polymer"
-      },
-      {
-        "qid": "Q136192512",
-        "label": "complex carbohydrates"
       }
     ],
     "monomers": [],
@@ -9852,6 +10001,55 @@
     "members": []
   },
   {
+    "qid": "Q1187513",
+    "label": "sodium alginate",
+    "description": "alginic acid's sodium salt",
+    "cxsmiles": [],
+    "photos": [],
+    "classes": [
+      {
+        "qid": "Q119896085",
+        "label": "type of polymer"
+      }
+    ],
+    "monomers": [],
+    "identifiers": {
+      "cas": [
+        "9005-38-3"
+      ],
+      "chebi": [
+        "53311"
+      ],
+      "pubchem_cid": [],
+      "pubchem_sid": [
+        "102406"
+      ],
+      "ec": [
+        "618-415-6"
+      ],
+      "echa": [
+        "100.123.676"
+      ],
+      "dsstox": [
+        "DTXSID0040410"
+      ],
+      "mesh": [],
+      "openalex": []
+    },
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/Sodium_alginate",
+      "nl": "https://nl.wikipedia.org/wiki/Natriumalginaat",
+      "de": "https://de.wikipedia.org/wiki/Natriumalginat",
+      "fr": "https://fr.wikipedia.org/wiki/Alginate_de_sodium",
+      "it": "https://it.wikipedia.org/wiki/Alginato_di_sodio",
+      "es": "https://es.wikipedia.org/wiki/Alginato",
+      "ru": "https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D1%8C%D0%B3%D0%B8%D0%BD%D0%B0%D1%82_%D0%BD%D0%B0%D1%82%D1%80%D0%B8%D1%8F",
+      "ja": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%82%AE%E3%83%B3%E9%85%B8%E3%83%8A%E3%83%88%E3%83%AA%E3%82%A6%E3%83%A0"
+    },
+    "properties": [],
+    "members": []
+  },
+  {
     "qid": "Q1779465",
     "label": "cellulose dinitrate",
     "description": null,
@@ -11047,7 +11245,6 @@
     },
     "wikipedia": {
       "en": "https://en.wikipedia.org/wiki/Polystyrene_sulfonate",
-      "fr": "https://fr.wikipedia.org/wiki/Poly(styr%C3%A8ne_sulfonate)_de_sodium",
       "es": "https://es.wikipedia.org/wiki/Sulfonato_de_poliestireno",
       "fa": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84%DB%8C_%D8%A7%D8%B3%D8%AA%D8%A7%DB%8C%D8%B1%D9%86_%D8%B3%D9%88%D9%84%D9%81%D9%88%D9%86%D8%A7%D8%AA",
       "zh": "https://zh.wikipedia.org/wiki/%E8%81%9A%E8%8B%AF%E4%B9%99%E7%83%AF%E7%A3%BA%E9%85%B8"
@@ -12636,6 +12833,45 @@
       "openalex": []
     },
     "wikipedia": {},
+    "properties": [],
+    "members": []
+  },
+  {
+    "qid": "Q10474540",
+    "label": "distarch phosphate",
+    "description": "modified starch used as a food additive",
+    "cxsmiles": [],
+    "photos": [],
+    "classes": [
+      {
+        "qid": "Q119896085",
+        "label": "type of polymer"
+      }
+    ],
+    "monomers": [],
+    "identifiers": {
+      "cas": [
+        "55963-33-2"
+      ],
+      "chebi": [],
+      "pubchem_cid": [],
+      "pubchem_sid": [],
+      "ec": [
+        "611-338-9"
+      ],
+      "echa": [
+        "100.109.433"
+      ],
+      "dsstox": [
+        "DTXSID101009769"
+      ],
+      "mesh": [],
+      "openalex": []
+    },
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/Distarch_phosphate",
+      "ru": "https://ru.wikipedia.org/wiki/%D0%94%D0%B8%D0%BA%D1%80%D0%B0%D1%85%D0%BC%D0%B0%D0%BB%D1%84%D0%BE%D1%81%D1%84%D0%B0%D1%82"
+    },
     "properties": [],
     "members": []
   },
@@ -14396,15 +14632,11 @@
   },
   {
     "qid": "Q72501213",
-    "label": "Poly(allylamine hydrochloride)",
-    "description": "chemical compound",
+    "label": "poly(allylamine hydrochloride)",
+    "description": "type of polymer",
     "cxsmiles": [],
     "photos": [],
     "classes": [
-      {
-        "qid": "Q113145171",
-        "label": "type of chemical entity"
-      },
       {
         "qid": "Q119896085",
         "label": "type of polymer"
@@ -14418,12 +14650,11 @@
     ],
     "identifiers": {
       "cas": [
+        "110507-15-8",
         "71550-12-4"
       ],
       "chebi": [],
-      "pubchem_cid": [
-        "Poly(Allylamine Hydrochloride)"
-      ],
+      "pubchem_cid": [],
       "pubchem_sid": [
         "516575498"
       ],
@@ -14684,6 +14915,52 @@
       {
         "qid": "Q82475993",
         "label": "(¹³C₃)Prop-2-enoic acid",
+        "cxsmiles": [],
+        "photos": [],
+        "wikipedia": {}
+      }
+    ]
+  },
+  {
+    "qid": "Q72518085",
+    "label": "methoxypolyethylene glycol",
+    "description": "type of polymer",
+    "cxsmiles": [
+      "COCCO[H] |Sg:n:2,3,4::ht|"
+    ],
+    "photos": [],
+    "classes": [
+      {
+        "qid": "Q119896085",
+        "label": "type of polymer"
+      }
+    ],
+    "monomers": [],
+    "identifiers": {
+      "cas": [
+        "9004-74-4"
+      ],
+      "chebi": [],
+      "pubchem_cid": [],
+      "pubchem_sid": [],
+      "ec": [
+        "618-394-3"
+      ],
+      "echa": [
+        "100.119.825"
+      ],
+      "dsstox": [
+        "DTXSID101349127"
+      ],
+      "mesh": [],
+      "openalex": []
+    },
+    "wikipedia": {},
+    "properties": [],
+    "members": [
+      {
+        "qid": "Q82475521",
+        "label": "2-[(¹³C)Methyloxy](¹³C₂)ethan-1-ol",
         "cxsmiles": [],
         "photos": [],
         "wikipedia": {}
