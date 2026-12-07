@@ -821,6 +821,20 @@
         "cxsmiles": [],
         "photos": [],
         "wikipedia": {}
+      },
+      {
+        "qid": "Q142386206",
+        "label": "Q142386206",
+        "cxsmiles": [],
+        "photos": [],
+        "wikipedia": {}
+      },
+      {
+        "qid": "Q142386303",
+        "label": "Q142386303",
+        "cxsmiles": [],
+        "photos": [],
+        "wikipedia": {}
       }
     ]
   },
@@ -1027,7 +1041,7 @@
             "property": "P1462",
             "label": "standards body",
             "value": "Q621977",
-            "valueLabel": "ASTM International",
+            "valueLabel": "American Society for Testing and Materials",
             "unit": null
           }
         ],
@@ -1065,7 +1079,7 @@
             "property": "P1462",
             "label": "standards body",
             "value": "Q621977",
-            "valueLabel": "ASTM International",
+            "valueLabel": "American Society for Testing and Materials",
             "unit": null
           }
         ],
@@ -3246,7 +3260,7 @@
   {
     "qid": "Q143937",
     "label": "neoprene",
-    "description": "synthetic polymer resembling rubber, resistant to oil, heat, and weathering.",
+    "description": "synthetic polymer resembling rubber, resistant to oil, heat, and weathering",
     "cxsmiles": [
       "[*]C\\C(Cl)=C\\C[*] |Sg:n:1,2,3,4,5::ht|"
     ],
@@ -8525,7 +8539,28 @@
       "ja": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A1%E3%83%81%E3%83%AB%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%AD%E3%82%AD%E3%82%B5%E3%83%B3",
       "zh": "https://zh.wikipedia.org/wiki/%E8%81%9A%E4%BA%8C%E7%94%B2%E5%9F%BA%E7%9F%BD%E6%B0%A7%E7%83%B7"
     },
-    "properties": [],
+    "properties": [
+      {
+        "property": "P5670",
+        "label": "glass transition temperature",
+        "value": "150.0",
+        "lower": null,
+        "upper": null,
+        "unit": {
+          "qid": "Q11579",
+          "label": "kelvin"
+        },
+        "qualifiers": [],
+        "references": [
+          {
+            "source": "Q142342200",
+            "label": "Enzymatic Synthesis and Solid-State Properties of Aliphatic Polyesteramides with Polydimethylsiloxane Blocks",
+            "doi": "10.1021/MA070671I",
+            "url": null
+          }
+        ]
+      }
+    ],
     "members": []
   },
   {
@@ -8676,6 +8711,60 @@
       "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D0%B8%D0%B2%D0%B8%D0%BD%D0%B8%D0%BB%D0%BF%D0%B8%D1%80%D1%80%D0%BE%D0%BB%D0%B8%D0%B4%D0%BE%D0%BD",
       "ja": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%AA%E3%83%93%E3%83%8B%E3%83%AB%E3%83%94%E3%83%AD%E3%83%AA%E3%83%89%E3%83%B3",
       "zh": "https://zh.wikipedia.org/wiki/%E8%81%9A%E4%B9%99%E7%83%AF%E5%90%A1%E5%92%AF%E7%83%B7%E9%85%AE"
+    },
+    "properties": [],
+    "members": []
+  },
+  {
+    "qid": "Q416002",
+    "label": "polyacrylamide",
+    "description": "chemical compound",
+    "cxsmiles": [],
+    "photos": [],
+    "classes": [
+      {
+        "qid": "Q119896085",
+        "label": "type of polymer"
+      }
+    ],
+    "monomers": [
+      {
+        "qid": "Q342939",
+        "label": "acrylamide"
+      }
+    ],
+    "identifiers": {
+      "cas": [
+        "9003-05-8"
+      ],
+      "chebi": [
+        "51135"
+      ],
+      "pubchem_cid": [],
+      "pubchem_sid": [],
+      "ec": [
+        "618-350-3"
+      ],
+      "echa": [
+        "100.118.050"
+      ],
+      "dsstox": [
+        "DTXSID7042308"
+      ],
+      "mesh": [],
+      "openalex": [
+        "C2778862431"
+      ]
+    },
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/Polyacrylamide",
+      "nl": "https://nl.wikipedia.org/wiki/Polyacrylamide",
+      "de": "https://de.wikipedia.org/wiki/Polyacrylamid",
+      "fr": "https://fr.wikipedia.org/wiki/Polyacrylamide",
+      "es": "https://es.wikipedia.org/wiki/Poliacrilamida",
+      "fa": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84%DB%8C%E2%80%8C%D8%A7%DA%A9%D8%B1%DB%8C%D9%84%E2%80%8C%D8%A2%D9%85%DB%8C%D8%AF",
+      "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D0%B8%D0%B0%D0%BA%D1%80%D0%B8%D0%BB%D0%B0%D0%BC%D0%B8%D0%B4",
+      "zh": "https://zh.wikipedia.org/wiki/%E8%81%9A%E4%B8%99%E7%83%AF%E9%85%B0%E8%83%BA"
     },
     "properties": [],
     "members": []
@@ -9516,45 +9605,6 @@
     "wikipedia": {
       "en": "https://en.wikipedia.org/wiki/Poly(4-vinylphenol)",
       "fr": "https://fr.wikipedia.org/wiki/Poly-4-vinylph%C3%A9nol"
-    },
-    "properties": [],
-    "members": []
-  },
-  {
-    "qid": "Q781350",
-    "label": "lipoteichoic acid",
-    "description": "group of chemical compounds",
-    "cxsmiles": [],
-    "photos": [],
-    "classes": [
-      {
-        "qid": "Q81163",
-        "label": "polymer"
-      }
-    ],
-    "monomers": [],
-    "identifiers": {
-      "cas": [],
-      "chebi": [
-        "28640"
-      ],
-      "pubchem_cid": [],
-      "pubchem_sid": [],
-      "ec": [],
-      "echa": [],
-      "dsstox": [],
-      "mesh": [],
-      "openalex": [
-        "C6977687"
-      ]
-    },
-    "wikipedia": {
-      "en": "https://en.wikipedia.org/wiki/Lipoteichoic_acid",
-      "fr": "https://fr.wikipedia.org/wiki/Acide_lipot%C3%A9icho%C3%AFque",
-      "es": "https://es.wikipedia.org/wiki/%C3%81cido_lipoteicoico",
-      "ru": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D0%BF%D0%BE%D1%82%D0%B5%D0%B9%D1%85%D0%BE%D0%B5%D0%B2%D1%8B%D0%B5_%D0%BA%D0%B8%D1%81%D0%BB%D0%BE%D1%82%D1%8B",
-      "ja": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%9D%E3%82%BF%E3%82%A4%E3%82%B3%E9%85%B8",
-      "zh": "https://zh.wikipedia.org/wiki/%E8%84%82%E5%A3%81%E9%85%B8"
     },
     "properties": [],
     "members": []
