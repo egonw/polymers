@@ -283,6 +283,24 @@
     ],
     "members": [
       {
+        "qid": "Q201552",
+        "label": "inulin",
+        "cxsmiles": [],
+        "photos": [],
+        "wikipedia": {
+          "en": "https://en.wikipedia.org/wiki/Inulin",
+          "nl": "https://nl.wikipedia.org/wiki/Inuline",
+          "de": "https://de.wikipedia.org/wiki/Inulin",
+          "fr": "https://fr.wikipedia.org/wiki/Inuline",
+          "it": "https://it.wikipedia.org/wiki/Inulina",
+          "es": "https://es.wikipedia.org/wiki/Inulina",
+          "fa": "https://fa.wikipedia.org/wiki/%D8%A7%DB%8C%D9%86%D9%88%D9%84%DB%8C%D9%86",
+          "ru": "https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D1%83%D0%BB%D0%B8%D0%BD",
+          "ja": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%8C%E3%83%AA%E3%83%B3",
+          "zh": "https://zh.wikipedia.org/wiki/%E8%8F%8A%E7%B2%89"
+        }
+      },
+      {
         "qid": "Q218778",
         "label": "sago",
         "cxsmiles": [],
@@ -2377,7 +2395,7 @@
   },
   {
     "qid": "Q132059",
-    "label": "Polymethylpentene",
+    "label": "polymethylpentene",
     "description": "polymer",
     "cxsmiles": [
       "[*]C(CC(C)C)C[*] |Sg:n:1,2,3,4,5,6::ht|"
@@ -2391,8 +2409,8 @@
     ],
     "classes": [
       {
-        "qid": "Q81163",
-        "label": "polymer"
+        "qid": "Q119896085",
+        "label": "type of polymer"
       }
     ],
     "monomers": [
@@ -3949,7 +3967,12 @@
         "label": "type of polymer"
       }
     ],
-    "monomers": [],
+    "monomers": [
+      {
+        "qid": "Q408984",
+        "label": "terephthalic acid"
+      }
+    ],
     "identifiers": {
       "cas": [
         "24968-12-5"
@@ -7301,10 +7324,6 @@
     ],
     "classes": [
       {
-        "qid": "Q113145171",
-        "label": "type of chemical entity"
-      },
-      {
         "qid": "Q119896085",
         "label": "type of polymer"
       }
@@ -7474,15 +7493,7 @@
       "zh": "https://zh.wikipedia.org/wiki/%E7%B3%96%E5%8E%9F"
     },
     "properties": [],
-    "members": [
-      {
-        "qid": "Q67064403",
-        "label": "liver glycogen",
-        "cxsmiles": [],
-        "photos": [],
-        "wikipedia": {}
-      }
-    ]
+    "members": []
   },
   {
     "qid": "Q177570",
@@ -8877,6 +8888,70 @@
     },
     "properties": [],
     "members": []
+  },
+  {
+    "qid": "Q417637",
+    "label": "polyaniline",
+    "description": "conducting semi-flexible rod polymer",
+    "cxsmiles": [],
+    "photos": [
+      {
+        "file": "Polyaniline nanofiber sem.png",
+        "artist": "Mao-Chen Liu, Ching-Liang Dai, Chih-Hua Chan, and Chyan-Chyi Wu",
+        "license": "CC BY 3.0"
+      }
+    ],
+    "classes": [
+      {
+        "qid": "Q119896085",
+        "label": "type of polymer"
+      }
+    ],
+    "monomers": [],
+    "identifiers": {
+      "cas": [
+        "25233-30-1"
+      ],
+      "chebi": [
+        "61477"
+      ],
+      "pubchem_cid": [],
+      "pubchem_sid": [],
+      "ec": [],
+      "echa": [],
+      "dsstox": [],
+      "mesh": [],
+      "openalex": [
+        "C2777580120"
+      ]
+    },
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/Polyaniline",
+      "de": "https://de.wikipedia.org/wiki/Polyanilin",
+      "fr": "https://fr.wikipedia.org/wiki/Polyaniline",
+      "it": "https://it.wikipedia.org/wiki/Polianilina",
+      "es": "https://es.wikipedia.org/wiki/Polianilina",
+      "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D0%B8%D0%B0%D0%BD%D0%B8%D0%BB%D0%B8%D0%BD",
+      "ja": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%AA%E3%82%A2%E3%83%8B%E3%83%AA%E3%83%B3",
+      "zh": "https://zh.wikipedia.org/wiki/%E8%81%9A%E8%8B%AF%E8%83%BA"
+    },
+    "properties": [],
+    "members": [
+      {
+        "qid": "Q115486822",
+        "label": "emeraldine",
+        "cxsmiles": [],
+        "photos": [],
+        "wikipedia": {}
+      },
+      {
+        "qid": "Q115566216",
+        "label": "nigraniline",
+        "cxsmiles": [],
+        "photos": [],
+        "wikipedia": {}
+      }
+    ]
   },
   {
     "qid": "Q417947",
@@ -10623,12 +10698,8 @@
     "photos": [],
     "classes": [
       {
-        "qid": "Q81163",
-        "label": "polymer"
-      },
-      {
-        "qid": "Q113145171",
-        "label": "type of chemical entity"
+        "qid": "Q119896085",
+        "label": "type of polymer"
       }
     ],
     "monomers": [
@@ -11212,6 +11283,41 @@
       "fa": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84%DB%8C%E2%80%8C%D8%A7%D8%AA%DB%8C%D9%84%D9%86_%D9%85%D8%B4%D8%A8%DA%A9",
       "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D1%88%D0%B8%D1%82%D1%8B%D0%B9_%D0%BF%D0%BE%D0%BB%D0%B8%D1%8D%D1%82%D0%B8%D0%BB%D0%B5%D0%BD",
       "ja": "https://ja.wikipedia.org/wiki/%E6%9E%B6%E6%A9%8B%E3%83%9D%E3%83%AA%E3%82%A8%E3%83%81%E3%83%AC%E3%83%B3"
+    },
+    "properties": [],
+    "members": []
+  },
+  {
+    "qid": "Q3232180",
+    "label": "poly(p-phenylene)",
+    "description": "Polymer",
+    "cxsmiles": [],
+    "photos": [],
+    "classes": [
+      {
+        "qid": "Q119896085",
+        "label": "type of polymer"
+      }
+    ],
+    "monomers": [],
+    "identifiers": {
+      "cas": [],
+      "chebi": [],
+      "pubchem_cid": [],
+      "pubchem_sid": [],
+      "ec": [],
+      "echa": [],
+      "dsstox": [],
+      "mesh": [],
+      "openalex": [
+        "C2775939985"
+      ]
+    },
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/Poly(p-phenylene)",
+      "de": "https://de.wikipedia.org/wiki/Polyphenylene",
+      "ja": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%AA%E3%83%91%E3%83%A9%E3%83%95%E3%82%A7%E3%83%8B%E3%83%AC%E3%83%B3",
+      "zh": "https://zh.wikipedia.org/wiki/%E8%81%9A%E5%AF%B9%E4%BA%9A%E8%8B%AF"
     },
     "properties": [],
     "members": []
@@ -11959,6 +12065,42 @@
       "en": "https://en.wikipedia.org/wiki/Compound_48/80",
       "fr": "https://fr.wikipedia.org/wiki/Compos%C3%A9_48/80",
       "zh": "https://zh.wikipedia.org/wiki/%E5%8C%96%E5%90%88%E7%89%A948/80"
+    },
+    "properties": [],
+    "members": []
+  },
+  {
+    "qid": "Q5289051",
+    "label": "dolichol monophosphate",
+    "description": "chemical compound",
+    "cxsmiles": [],
+    "photos": [],
+    "classes": [
+      {
+        "qid": "Q119896085",
+        "label": "type of polymer"
+      }
+    ],
+    "monomers": [],
+    "identifiers": {
+      "cas": [
+        "12698-55-4"
+      ],
+      "chebi": [],
+      "pubchem_cid": [
+        "24892715"
+      ],
+      "pubchem_sid": [],
+      "ec": [],
+      "echa": [],
+      "dsstox": [],
+      "mesh": [],
+      "openalex": []
+    },
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/Dolichol_monophosphate",
+      "es": "https://es.wikipedia.org/wiki/Dolicol_monofosfato",
+      "fa": "https://fa.wikipedia.org/wiki/%D8%AF%D9%88%D9%84%DB%8C%DA%A9%D9%88%D9%84_%D9%85%D9%88%D9%86%D9%88%D9%81%D8%B3%D9%81%D8%A7%D8%AA"
     },
     "properties": [],
     "members": []
@@ -12861,10 +13003,6 @@
     "cxsmiles": [],
     "photos": [],
     "classes": [
-      {
-        "qid": "Q113145171",
-        "label": "type of chemical entity"
-      },
       {
         "qid": "Q119896085",
         "label": "type of polymer"
@@ -15018,6 +15156,36 @@
     ]
   },
   {
+    "qid": "Q73646921",
+    "label": "polyvinylpyridine N-oxide",
+    "description": "compound tht inhibits the cytotoxic action of quartz",
+    "cxsmiles": [],
+    "photos": [],
+    "classes": [
+      {
+        "qid": "Q119896085",
+        "label": "type of polymer"
+      }
+    ],
+    "monomers": [],
+    "identifiers": {
+      "cas": [],
+      "chebi": [],
+      "pubchem_cid": [],
+      "pubchem_sid": [],
+      "ec": [],
+      "echa": [],
+      "dsstox": [],
+      "mesh": [
+        "D011144"
+      ],
+      "openalex": []
+    },
+    "wikipedia": {},
+    "properties": [],
+    "members": []
+  },
+  {
     "qid": "Q74447161",
     "label": "polyethylene furandicarboxylate",
     "description": "polymer",
@@ -15052,10 +15220,6 @@
     "cxsmiles": [],
     "photos": [],
     "classes": [
-      {
-        "qid": "Q113145171",
-        "label": "type of chemical entity"
-      },
       {
         "qid": "Q119896085",
         "label": "type of polymer"
@@ -15582,10 +15746,6 @@
     ],
     "photos": [],
     "classes": [
-      {
-        "qid": "Q113145171",
-        "label": "type of chemical entity"
-      },
       {
         "qid": "Q119896085",
         "label": "type of polymer"
