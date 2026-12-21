@@ -7493,7 +7493,15 @@
       "zh": "https://zh.wikipedia.org/wiki/%E7%B3%96%E5%8E%9F"
     },
     "properties": [],
-    "members": []
+    "members": [
+      {
+        "qid": "Q67064403",
+        "label": "liver glycogen",
+        "cxsmiles": [],
+        "photos": [],
+        "wikipedia": {}
+      }
+    ]
   },
   {
     "qid": "Q177570",
@@ -7576,7 +7584,7 @@
     "classes": [
       {
         "qid": "Q17339814",
-        "label": "group or class of chemical substances"
+        "label": "class of chemical substances"
       },
       {
         "qid": "Q119896085",
@@ -8122,7 +8130,7 @@
   },
   {
     "qid": "Q408205",
-    "label": "Polyhexanide",
+    "label": "polyhexanide",
     "description": "polymer",
     "cxsmiles": [
       "[*]NC(=N)NC(=N)NCCCCCC[*] |Sg:n:1,2,3,4,5,6,7,8,9,10,11,12,13::ht|"
@@ -8130,25 +8138,22 @@
     "photos": [],
     "classes": [
       {
-        "qid": "Q81163",
-        "label": "polymer"
+        "qid": "Q119896085",
+        "label": "type of polymer"
       }
     ],
     "monomers": [],
     "identifiers": {
       "cas": [
-        "32289-58-0"
+        "28757-47-3"
       ],
       "chebi": [],
-      "pubchem_cid": [
-        "20977"
-      ],
+      "pubchem_cid": [],
       "pubchem_sid": [
-        "134222025"
+        "134222025",
+        "505862582"
       ],
-      "ec": [
-        "608-723-9"
-      ],
+      "ec": [],
       "echa": [],
       "dsstox": [
         "DTXSID7041099"
@@ -8451,12 +8456,8 @@
     "photos": [],
     "classes": [
       {
-        "qid": "Q81163",
-        "label": "polymer"
-      },
-      {
-        "qid": "Q188245",
-        "label": "polyester"
+        "qid": "Q119896085",
+        "label": "type of polymer"
       }
     ],
     "monomers": [
@@ -13699,7 +13700,7 @@
       },
       {
         "qid": "Q17339814",
-        "label": "group or class of chemical substances"
+        "label": "class of chemical substances"
       }
     ],
     "monomers": [],
@@ -14036,6 +14037,49 @@
       "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D0%B8%D0%B3%D0%B5%D0%BA%D1%81%D0%B0%D0%BC%D0%B5%D1%82%D0%B8%D0%BB%D0%B5%D0%BD%D0%B3%D1%83%D0%B0%D0%BD%D0%B8%D0%B4%D0%B8%D0%BD",
       "ja": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%AA%E3%83%98%E3%82%AD%E3%82%B5%E3%83%A1%E3%83%81%E3%83%AC%E3%83%B3%E3%82%B0%E3%82%A2%E3%83%8B%E3%82%B8%E3%83%B3",
       "zh": "https://zh.wikipedia.org/wiki/%E8%81%9A%E5%85%AD%E4%BA%9A%E7%94%B2%E5%9F%BA%E8%83%8D%E7%9B%90%E9%85%B8%E7%9B%90"
+    },
+    "properties": [],
+    "members": []
+  },
+  {
+    "qid": "Q25101580",
+    "label": "PEG-PVA",
+    "description": "polymer",
+    "cxsmiles": [],
+    "photos": [],
+    "classes": [
+      {
+        "qid": "Q119896085",
+        "label": "type of polymer"
+      }
+    ],
+    "monomers": [
+      {
+        "qid": "Q194207",
+        "label": "ethylene glycol"
+      },
+      {
+        "qid": "Q409591",
+        "label": "vinyl alcohol"
+      }
+    ],
+    "identifiers": {
+      "cas": [
+        "96734-39-3"
+      ],
+      "chebi": [],
+      "pubchem_cid": [],
+      "pubchem_sid": [],
+      "ec": [],
+      "echa": [],
+      "dsstox": [
+        "DTXSID901011560"
+      ],
+      "mesh": [],
+      "openalex": []
+    },
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/PEG-PVA"
     },
     "properties": [],
     "members": []
@@ -17095,6 +17139,42 @@
     "wikipedia": {
       "de": "https://de.wikipedia.org/wiki/MQ-Siliconcopolymere"
     },
+    "properties": [],
+    "members": []
+  },
+  {
+    "qid": "Q142639442",
+    "label": "polyhexanide hydrochloride",
+    "description": "type of polymer",
+    "cxsmiles": [
+      "[*]NC(=N)NC(=N)NCCCCCC[*].Cl |Sg:n:1,2,3,4,5,6,7,8,9,10,11,12,13,15::ht|"
+    ],
+    "photos": [],
+    "classes": [
+      {
+        "qid": "Q119896085",
+        "label": "type of polymer"
+      }
+    ],
+    "monomers": [],
+    "identifiers": {
+      "cas": [
+        "32289-58-0"
+      ],
+      "chebi": [],
+      "pubchem_cid": [],
+      "pubchem_sid": [],
+      "ec": [
+        "608-723-9"
+      ],
+      "echa": [
+        "100.115.789"
+      ],
+      "dsstox": [],
+      "mesh": [],
+      "openalex": []
+    },
+    "wikipedia": {},
     "properties": [],
     "members": []
   }
