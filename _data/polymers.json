@@ -7998,7 +7998,7 @@
   {
     "qid": "Q337231",
     "label": "hyaluronic acid",
-    "description": "naturally occurring polysaccharide used in skincare for moisture retention and skin hydration",
+    "description": "Naturally occurring polysaccharide used in skincare for moisture retention and skin hydration. Also used for fake advertisements for joints pain relief.",
     "cxsmiles": [],
     "photos": [],
     "classes": [
@@ -10209,6 +10209,334 @@
     },
     "properties": [],
     "members": []
+  },
+  {
+    "qid": "Q1812439",
+    "label": "vinyl polymer",
+    "description": "group of polymers derived from substituted vinyl monomers",
+    "cxsmiles": [],
+    "photos": [],
+    "classes": [
+      {
+        "qid": "Q119896085",
+        "label": "type of polymer"
+      }
+    ],
+    "monomers": [
+      {
+        "qid": "Q75004043",
+        "label": "vinyl compound"
+      }
+    ],
+    "identifiers": {
+      "cas": [],
+      "chebi": [],
+      "pubchem_cid": [],
+      "pubchem_sid": [],
+      "ec": [],
+      "echa": [],
+      "dsstox": [],
+      "mesh": [
+        "D011145"
+      ],
+      "openalex": [
+        "C104818351",
+        "C2910387582"
+      ]
+    },
+    "wikipedia": {
+      "en": "https://en.wikipedia.org/wiki/Vinyl_polymer",
+      "ru": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%BD%D0%B8%D0%BB%D0%BE%D0%B2%D1%8B%D0%B5_%D0%BF%D0%BE%D0%BB%D0%B8%D0%BC%D0%B5%D1%80%D1%8B"
+    },
+    "properties": [],
+    "members": [
+      {
+        "qid": "Q143429",
+        "label": "polyethylene",
+        "cxsmiles": [
+          "[*]CC[*] |Sg:n:1,2::ht|"
+        ],
+        "photos": [
+          {
+            "file": "Polyethylene balls1.jpg",
+            "artist": "Lluis tgn",
+            "license": "CC BY-SA 3.0"
+          }
+        ],
+        "wikipedia": {
+          "en": "https://en.wikipedia.org/wiki/Polyethylene",
+          "nl": "https://nl.wikipedia.org/wiki/Polyetheen",
+          "de": "https://de.wikipedia.org/wiki/Polyethylen",
+          "fr": "https://fr.wikipedia.org/wiki/Poly%C3%A9thyl%C3%A8ne",
+          "it": "https://it.wikipedia.org/wiki/Polietilene",
+          "es": "https://es.wikipedia.org/wiki/Polietileno",
+          "fa": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84%DB%8C%E2%80%8C%D8%A7%D8%AA%DB%8C%D9%84%D9%86",
+          "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D0%B8%D1%8D%D1%82%D0%B8%D0%BB%D0%B5%D0%BD",
+          "ja": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%AA%E3%82%A8%E3%83%81%E3%83%AC%E3%83%B3",
+          "zh": "https://zh.wikipedia.org/wiki/%E8%81%9A%E4%B9%99%E7%83%AF"
+        }
+      },
+      {
+        "qid": "Q146174",
+        "label": "polypropylene",
+        "cxsmiles": [
+          "[*]CC(C)[*] |Sg:n:1,2,3::ht|"
+        ],
+        "photos": [],
+        "wikipedia": {
+          "en": "https://en.wikipedia.org/wiki/Polypropylene",
+          "nl": "https://nl.wikipedia.org/wiki/Polypropeen",
+          "de": "https://de.wikipedia.org/wiki/Polypropylen",
+          "fr": "https://fr.wikipedia.org/wiki/Polypropyl%C3%A8ne",
+          "it": "https://it.wikipedia.org/wiki/Polipropilene",
+          "es": "https://es.wikipedia.org/wiki/Polipropileno",
+          "fa": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84%DB%8C%E2%80%8C%D9%BE%D8%B1%D9%88%D9%BE%DB%8C%D9%84%D9%86",
+          "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D0%B8%D0%BF%D1%80%D0%BE%D0%BF%D0%B8%D0%BB%D0%B5%D0%BD",
+          "ja": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%AA%E3%83%97%E3%83%AD%E3%83%94%E3%83%AC%E3%83%B3",
+          "zh": "https://zh.wikipedia.org/wiki/%E8%81%9A%E4%B8%99%E7%83%AF"
+        }
+      },
+      {
+        "qid": "Q146243",
+        "label": "polystyrene",
+        "cxsmiles": [
+          "[*]C(c1ccccc1)C[*] |Sg:n:1,2,3,4,5,6,7,8::ht|"
+        ],
+        "photos": [
+          {
+            "file": "201904 Man carrying polystyrene boxes in Guiyang, China.jpg",
+            "artist": "Jonashtand",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "file": "Polistirolo.JPG",
+            "artist": "Phyrexian",
+            "license": "CC BY-SA 3.0"
+          },
+          {
+            "file": "Polystyrene expanded in SEM.jpg",
+            "artist": "HaefnerP",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "wikipedia": {
+          "en": "https://en.wikipedia.org/wiki/Polystyrene",
+          "nl": "https://nl.wikipedia.org/wiki/Polystyreen",
+          "de": "https://de.wikipedia.org/wiki/Polystyrol",
+          "fr": "https://fr.wikipedia.org/wiki/Polystyr%C3%A8ne",
+          "it": "https://it.wikipedia.org/wiki/Polistirene",
+          "es": "https://es.wikipedia.org/wiki/Poliestireno",
+          "fa": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84%DB%8C%E2%80%8C%D8%A7%D8%B3%D8%AA%D8%A7%DB%8C%D8%B1%D9%86",
+          "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%BB",
+          "ja": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%AA%E3%82%B9%E3%83%81%E3%83%AC%E3%83%B3",
+          "zh": "https://zh.wikipedia.org/wiki/%E8%81%9A%E8%8B%AF%E4%B9%99%E7%83%AF"
+        }
+      },
+      {
+        "qid": "Q146339",
+        "label": "polyvinyl alcohol",
+        "cxsmiles": [
+          "[*]CC(O)[*] |Sg:n:1,2,3::ht|"
+        ],
+        "photos": [
+          {
+            "file": "Sample of Polyvinyl alcohol.jpg",
+            "artist": "LHcheM",
+            "license": "CC BY-SA 3.0"
+          }
+        ],
+        "wikipedia": {
+          "en": "https://en.wikipedia.org/wiki/Polyvinyl_alcohol",
+          "nl": "https://nl.wikipedia.org/wiki/Polyvinylalcohol",
+          "de": "https://de.wikipedia.org/wiki/Polyvinylalkohol",
+          "fr": "https://fr.wikipedia.org/wiki/Alcool_polyvinylique",
+          "it": "https://it.wikipedia.org/wiki/Alcol_polivinilico",
+          "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D0%B8%D0%B2%D0%B8%D0%BD%D0%B8%D0%BB%D0%BE%D0%B2%D1%8B%D0%B9_%D1%81%D0%BF%D0%B8%D1%80%D1%82",
+          "ja": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%AA%E3%83%93%E3%83%8B%E3%83%AB%E3%82%A2%E3%83%AB%E3%82%B3%E3%83%BC%E3%83%AB",
+          "zh": "https://zh.wikipedia.org/wiki/%E8%81%9A%E4%B9%99%E7%83%AF%E9%86%87"
+        }
+      },
+      {
+        "qid": "Q146354",
+        "label": "polyvinyl acetate",
+        "cxsmiles": [
+          "[*]CC(OC(=O)C)[*] |Sg:n:1,2,3,4,5,6::ht|"
+        ],
+        "photos": [],
+        "wikipedia": {
+          "en": "https://en.wikipedia.org/wiki/Polyvinyl_acetate",
+          "nl": "https://nl.wikipedia.org/wiki/Polyvinylacetaat",
+          "de": "https://de.wikipedia.org/wiki/Polyvinylacetat",
+          "fr": "https://fr.wikipedia.org/wiki/Polyac%C3%A9tate_de_vinyle",
+          "it": "https://it.wikipedia.org/wiki/Polivinilacetato",
+          "es": "https://es.wikipedia.org/wiki/Acetato_de_polivinilo",
+          "fa": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84%DB%8C%E2%80%8C%D9%88%DB%8C%D9%86%DB%8C%D9%84_%D8%A7%D8%B3%D8%AA%D8%A7%D8%AA",
+          "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D0%B8%D0%B2%D0%B8%D0%BD%D0%B8%D0%BB%D0%B0%D1%86%D0%B5%D1%82%D0%B0%D1%82",
+          "ja": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%AA%E9%85%A2%E9%85%B8%E3%83%93%E3%83%8B%E3%83%AB",
+          "zh": "https://zh.wikipedia.org/wiki/%E8%81%9A%E9%86%8B%E9%85%B8%E4%B9%99%E7%83%AF%E9%85%AF"
+        }
+      },
+      {
+        "qid": "Q146368",
+        "label": "polyvinyl chloride",
+        "cxsmiles": [
+          "[*]CC([Cl])[*] |Sg:n:1,2,3::ht|"
+        ],
+        "photos": [
+          {
+            "file": "Men's black PVC pants 01.jpg",
+            "artist": "Ralph Schulz",
+            "license": "CC BY-SA 3.0"
+          }
+        ],
+        "wikipedia": {
+          "en": "https://en.wikipedia.org/wiki/Polyvinyl_chloride",
+          "nl": "https://nl.wikipedia.org/wiki/Polyvinylchloride",
+          "de": "https://de.wikipedia.org/wiki/Polyvinylchlorid",
+          "fr": "https://fr.wikipedia.org/wiki/Polychlorure_de_vinyle",
+          "it": "https://it.wikipedia.org/wiki/Polivinilcloruro",
+          "es": "https://es.wikipedia.org/wiki/Policloruro_de_vinilo",
+          "fa": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84%DB%8C%E2%80%8C%D9%88%DB%8C%D9%86%DB%8C%D9%84_%DA%A9%D9%84%D8%B1%D8%A7%DB%8C%D8%AF",
+          "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D0%B8%D0%B2%D0%B8%D0%BD%D0%B8%D0%BB%D1%85%D0%BB%D0%BE%D1%80%D0%B8%D0%B4",
+          "ja": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%AA%E5%A1%A9%E5%8C%96%E3%83%93%E3%83%8B%E3%83%AB",
+          "zh": "https://zh.wikipedia.org/wiki/%E8%81%9A%E6%B0%AF%E4%B9%99%E7%83%AF"
+        }
+      },
+      {
+        "qid": "Q413433",
+        "label": "polyvinylpyrrolidone",
+        "cxsmiles": [
+          "[*]CC(N1CCCC(=O)1)[*] |Sg:n:1,2,3,4,5,6,7,8::ht|"
+        ],
+        "photos": [],
+        "wikipedia": {
+          "en": "https://en.wikipedia.org/wiki/Polyvinylpyrrolidone",
+          "nl": "https://nl.wikipedia.org/wiki/Polyvinylpyrrolidon",
+          "de": "https://de.wikipedia.org/wiki/Polyvinylpyrrolidon",
+          "fr": "https://fr.wikipedia.org/wiki/Polyvinylpyrrolidone",
+          "it": "https://it.wikipedia.org/wiki/Polivinilpirrolidone",
+          "es": "https://es.wikipedia.org/wiki/Povidona_(pol%C3%ADmero)",
+          "fa": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84%DB%8C%E2%80%8C%D9%88%DB%8C%D9%86%DB%8C%D9%84%E2%80%8C%D9%BE%DB%8C%D8%B1%D9%88%D9%84%DB%8C%D8%AF%D9%88%D9%86",
+          "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D0%B8%D0%B2%D0%B8%D0%BD%D0%B8%D0%BB%D0%BF%D0%B8%D1%80%D1%80%D0%BE%D0%BB%D0%B8%D0%B4%D0%BE%D0%BD",
+          "ja": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%AA%E3%83%93%E3%83%8B%E3%83%AB%E3%83%94%E3%83%AD%E3%83%AA%E3%83%89%E3%83%B3",
+          "zh": "https://zh.wikipedia.org/wiki/%E8%81%9A%E4%B9%99%E7%83%AF%E5%90%A1%E5%92%AF%E7%83%B7%E9%85%AE"
+        }
+      },
+      {
+        "qid": "Q416002",
+        "label": "polyacrylamide",
+        "cxsmiles": [],
+        "photos": [],
+        "wikipedia": {
+          "en": "https://en.wikipedia.org/wiki/Polyacrylamide",
+          "nl": "https://nl.wikipedia.org/wiki/Polyacrylamide",
+          "de": "https://de.wikipedia.org/wiki/Polyacrylamid",
+          "fr": "https://fr.wikipedia.org/wiki/Polyacrylamide",
+          "es": "https://es.wikipedia.org/wiki/Poliacrilamida",
+          "fa": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84%DB%8C%E2%80%8C%D8%A7%DA%A9%D8%B1%DB%8C%D9%84%E2%80%8C%D8%A2%D9%85%DB%8C%D8%AF",
+          "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D0%B8%D0%B0%D0%BA%D1%80%D0%B8%D0%BB%D0%B0%D0%BC%D0%B8%D0%B4",
+          "zh": "https://zh.wikipedia.org/wiki/%E8%81%9A%E4%B8%99%E7%83%AF%E9%85%B0%E8%83%BA"
+        }
+      },
+      {
+        "qid": "Q3888260",
+        "label": "Q3888260",
+        "cxsmiles": [],
+        "photos": [],
+        "wikipedia": {
+          "it": "https://it.wikipedia.org/wiki/PVC-O"
+        }
+      },
+      {
+        "qid": "Q11189687",
+        "label": "Q11189687",
+        "cxsmiles": [],
+        "photos": [],
+        "wikipedia": {
+          "ja": "https://ja.wikipedia.org/wiki/ATBC-PVC"
+        }
+      },
+      {
+        "qid": "Q11308614",
+        "label": "syndiotactic polystyrene",
+        "cxsmiles": [],
+        "photos": [],
+        "wikipedia": {
+          "ja": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%B3%E3%82%B8%E3%82%AA%E3%82%BF%E3%82%AF%E3%83%81%E3%83%83%E3%82%AF%E3%83%9D%E3%83%AA%E3%82%B9%E3%83%81%E3%83%AC%E3%83%B3"
+        }
+      },
+      {
+        "qid": "Q11315293",
+        "label": "sofuto biniru",
+        "cxsmiles": [],
+        "photos": [],
+        "wikipedia": {
+          "en": "https://en.wikipedia.org/wiki/Sofubi",
+          "ja": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%95%E3%83%88%E3%83%93%E3%83%8B%E3%83%BC%E3%83%AB"
+        }
+      },
+      {
+        "qid": "Q25385241",
+        "label": "Q25385241",
+        "cxsmiles": [],
+        "photos": [],
+        "wikipedia": {
+          "de": "https://de.wikipedia.org/wiki/Airpop"
+        }
+      },
+      {
+        "qid": "Q57272759",
+        "label": "Purpolen®PP recycling",
+        "cxsmiles": [],
+        "photos": [],
+        "wikipedia": {}
+      },
+      {
+        "qid": "Q68091601",
+        "label": "Polyvinyl esters",
+        "cxsmiles": [],
+        "photos": [],
+        "wikipedia": {
+          "en": "https://en.wikipedia.org/wiki/Polyvinyl_ester",
+          "de": "https://de.wikipedia.org/wiki/Polyvinylester"
+        }
+      },
+      {
+        "qid": "Q73646921",
+        "label": "polyvinylpyridine N-oxide",
+        "cxsmiles": [],
+        "photos": [],
+        "wikipedia": {}
+      },
+      {
+        "qid": "Q118594126",
+        "label": "CELRe",
+        "cxsmiles": [],
+        "photos": [],
+        "wikipedia": {}
+      },
+      {
+        "qid": "Q127888545",
+        "label": "Q127888545",
+        "cxsmiles": [],
+        "photos": [],
+        "wikipedia": {}
+      },
+      {
+        "qid": "Q131574942",
+        "label": "SORPLAS",
+        "cxsmiles": [],
+        "photos": [],
+        "wikipedia": {}
+      },
+      {
+        "qid": "Q140403649",
+        "label": "Isotactic polypropylene",
+        "cxsmiles": [],
+        "photos": [],
+        "wikipedia": {}
+      }
+    ]
   },
   {
     "qid": "Q1925591",
@@ -14441,6 +14769,34 @@
       "de": "https://de.wikipedia.org/wiki/Styrol-Butadien-Styrol-Copolymer",
       "fr": "https://fr.wikipedia.org/wiki/Styr%C3%A8ne-butadi%C3%A8ne-styr%C3%A8ne"
     },
+    "properties": [],
+    "members": []
+  },
+  {
+    "qid": "Q42807558",
+    "label": "powdered cellulose",
+    "description": "food additive",
+    "cxsmiles": [],
+    "photos": [],
+    "classes": [
+      {
+        "qid": "Q119896085",
+        "label": "type of polymer"
+      }
+    ],
+    "monomers": [],
+    "identifiers": {
+      "cas": [],
+      "chebi": [],
+      "pubchem_cid": [],
+      "pubchem_sid": [],
+      "ec": [],
+      "echa": [],
+      "dsstox": [],
+      "mesh": [],
+      "openalex": []
+    },
+    "wikipedia": {},
     "properties": [],
     "members": []
   },
